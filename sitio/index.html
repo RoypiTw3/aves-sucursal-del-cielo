@@ -848,7 +848,7 @@ function birdHTML(a, i) {
   const bars = (c.picos || []).map(v => '<i style="height:' + Math.max(8, Math.round(v * 100)) + '%"></i>').join('');
   const fotosNido = nido.fotos || [];
   const galeria = fotosNido.length
-    ? '<div class="gal' + (fotosNido.length > 1 ? ' varias' : '') + '">' + fotosNido.map(f => '<figure><img src="' + f.src + '" alt="Nido de ' + esc(a.nombre) + '" loading="lazy"><figcaption>' + esc(f.lugar) + ' · Foto: ' + esc(f.autor) + '</figcaption></figure>').join('') + '</div>'
+    ? '<div class="gal' + (fotosNido.length > 1 ? ' varias' : '') + '">' + fotosNido.map(f => '<figure><img src="' + f.src + '" alt="Nido de ' + esc(a.nombre) + '" loading="lazy"><figcaption>' + (f.lugar ? esc(f.lugar) + ' · ' : '') + 'Foto: ' + esc(f.autor) + '</figcaption></figure>').join('') + '</div>'
     : (nido.ilus ? '<div class="gal"><figure class="ilu"><img src="' + nido.ilus + '" alt="Ilustración del nido de ' + esc(a.nombre) + '" loading="lazy"><figcaption>Ilustración: no hay fotos libres del nido de esta especie.</figcaption></figure></div>' : '');
   let n = 0;
   return ''
@@ -864,7 +864,7 @@ function birdHTML(a, i) {
         (c.ono ? '<p class="ono">' + esc(c.ono) + '</p>' : '')
       + '<div class="player"><button type="button" class="pbtn" data-play aria-label="Reproducir o pausar el canto">' + ICON_PLAY + '</button><div class="wave" data-wave aria-hidden="true">' + bars + '</div><span class="time" data-time>' + fmt(c.dur) + '</span></div>'
       + paras(c.frase)
-      + '<p class="cred">Grabación: ' + esc(c.autor) + ' · ' + esc(c.lugar) + ' · ' + enlace(c.url, c.xc) + '</p>') : '')
+      + '<p class="cred">Grabación: ' + esc(c.autor) + ' · ' + (c.lugar ? esc(c.lugar) + ' · ' : '') + enlace(c.url, c.xc) + '</p>') : '')
   + paso(++n, 'ver', 'Cómo reconocer' + la, paras(rec.frase) + facts(rec.datos))
   + paso(++n, 'cali', 'Dónde vive en Cali', paras(cali.frase)
       + '<ul class="lug">' + (cali.lugares || []).map(l => '<li><span class="pin">' + ICON_PIN + '</span><span><b>' + esc(l[0]) + '</b>' + (l[1] ? '<small>' + esc(l[1]) + '</small>' : '') + '</span></li>').join('') + '</ul>'
@@ -875,8 +875,8 @@ function birdHTML(a, i) {
   + '</section>'
   + '<section class="sec fu"><div class="wrap"><details><summary>Fuentes y créditos</summary>'
   +   '<h3>Fotos del ave' + (a.fotos.every(f => f.lugar === 'Cali') ? ', tomadas en Cali' : '') + '</h3><ul>' + uniqFotos(a).map(f => '<li>' + esc(f.autor) + ', ' + esc(f.licencia) + ', ' + enlace(f.url, f.fuente || 'Wikimedia Commons') + '</li>').join('') + '</ul>'
-  +   (fotosNido.length ? '<h3>Fotos del nido</h3><ul>' + fotosNido.map(f => '<li>' + esc(f.autor) + ', ' + esc(f.lugar) + ', ' + esc(f.licencia) + ', ' + enlace(f.url, 'iNaturalist') + '</li>').join('') + '</ul>' : '')
-  +   (c.src ? '<h3>Canto</h3><ul><li>' + esc(c.autor) + ', ' + esc(c.lugar) + ', ' + esc(c.licencia) + ', ' + enlace(c.url, c.xc + ' en xeno-canto') + '</li></ul>' : '')
+  +   (fotosNido.length ? '<h3>Fotos del nido</h3><ul>' + fotosNido.map(f => '<li>' + esc(f.autor) + (f.lugar ? ', ' + esc(f.lugar) : '') + ', ' + esc(f.licencia) + ', ' + enlace(f.url, 'iNaturalist') + '</li>').join('') + '</ul>' : '')
+  +   (c.src ? '<h3>Canto</h3><ul><li>' + esc(c.autor) + (c.lugar ? ', ' + esc(c.lugar) : '') + ', ' + esc(c.licencia) + ', ' + enlace(c.url, c.xc + ' en xeno-canto') + '</li></ul>' : '')
   +   '<h3>Información</h3><ul>' + (a.fuentes || []).map(f => '<li>' + enlace(f[1], f[0]) + '</li>').join('') + '</ul>'
   + '</details></div></section>'
   + otrasHTML(i) + footerHTML();
@@ -896,7 +896,7 @@ function creditosHTML() {
     + '<section class="sec cr"><div class="wrap"><h2>Créditos</h2>' + (P.creditos ? '<p>' + esc(P.creditos) + '</p>' : '')
     + A.map(a => '<h3>' + esc(a.nombre) + '</h3><ul>'
         + uniqFotos(a).map(f => '<li><b>Foto:</b> ' + esc(f.autor) + (f.lugar ? ', ' + esc(f.lugar) : '') + ', ' + esc(f.licencia) + ', <a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.fuente || 'Wikimedia Commons') + '</a></li>').join('')
-        + ((a.nido && a.nido.fotos) || []).map(f => '<li><b>Nido:</b> ' + esc(f.autor) + ', ' + esc(f.lugar) + ', ' + esc(f.licencia) + ', <a href="' + esc(f.url) + '" target="_blank" rel="noopener">iNaturalist</a></li>').join('')
+        + ((a.nido && a.nido.fotos) || []).map(f => '<li><b>Nido:</b> ' + esc(f.autor) + (f.lugar ? ', ' + esc(f.lugar) : '') + ', ' + esc(f.licencia) + ', <a href="' + esc(f.url) + '" target="_blank" rel="noopener">iNaturalist</a></li>').join('')
         + (a.canto && a.canto.src ? '<li><b>Canto:</b> ' + esc(a.canto.autor) + ', ' + esc(a.canto.licencia) + ', <a href="' + esc(a.canto.url) + '" target="_blank" rel="noopener">' + esc(a.canto.xc) + '</a></li>' : '')
         + '</ul>').join('')
     + '</div></section>' + footerHTML();

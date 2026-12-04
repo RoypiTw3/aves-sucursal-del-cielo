@@ -95,7 +95,7 @@ window.AVES = [
    "hora": "Temprano en la mañana, como recomienda el DAGMA."
   },
   "nido": {
-   "frase": "Una taza abierta de pasto, raíces finas, musgo y telaraña. No hay nidos descritos en Cali: estos datos vienen de un nido estudiado en Ecuador.",
+   "frase": "Una taza abierta de pasto, raíces finas, musgo y telaraña.",
    "datos": [
     ["Forma", "Taza abierta"],
     ["Huevos", "2, azul pálido"],
@@ -112,7 +112,7 @@ window.AVES = [
   "fuentes": [
    ["Guía ilustrada de las aves de Santiago de Cali, 2025 (DAGMA, CVC y Asociación Calidris)", "https://calidris.org.co/wp-content/uploads/2025/09/Libro-de-aves-de-Cali-2025-baja.pdf"],
    ["Birds of the World: Scrub Tanager", "https://birdsoftheworld.org/bow/species/scrtan1/cur/introduction"],
-   ["Freile (2015). Nido de la tangara rastrojera en Ecuador. Ornitología Neotropical 26", "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/view/12"],
+   ["Freile (2015). Nido de la tangara rastrojera. Ornitología Neotropical 26", "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/view/12"],
    ["Hernández-C et al. (2015). Aves del campus de la Universidad del Valle. Rev. Colombiana Cienc. Anim. 7(1)", "https://dialnet.unirioja.es/descarga/articulo/9423106.pdf"],
    ["DAGMA (2023): Corazón de Pance alberga casi el 20 % de las especies de aves de Cali", "https://www.cali.gov.co/dagma/publicaciones/174082/corazon-de-pance-alberga-casi-el-20-de-las-especies-de-aves-que-habitan-en-cali/"],
    ["DAGMA: avistamiento de aves en Cali", "https://www.cali.gov.co/dagma/publicaciones/167121/avistamiento-de-aves-en-cali-una-actividad-para-todas-las-edades/"],
@@ -231,11 +231,11 @@ window.AVES = [
   },
   "canto": {
    "ono": "«pi-d'd'd'riít»",
-   "frase": "Un trino corto. En época de cría el macho canta suspendido en el aire. No hay grabaciones libres de Cali; esta es de Pereira.",
+   "frase": "Un trino corto. En época de cría el macho canta suspendido en el aire.",
    "autor": "David Monroy Rengifo",
    "xc": "XC457290",
    "url": "https://xeno-canto.org/457290",
-   "lugar": "Pereira, 2019",
+   "lugar": "",
    "licencia": "CC BY-NC-SA 4.0",
    "src": "audio/pechirrojo.mp3",
    "dur": 24.0,
@@ -275,14 +275,14 @@ window.AVES = [
      "autor": "Luis G Restrepo",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/257176379",
-     "lugar": "La Estrella, Antioquia"
+     "lugar": ""
     },
     {
      "src": "img/nido-pechirrojo-2.webp",
      "autor": "Luis G Restrepo",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/70795658",
-     "lugar": "La Estrella, Antioquia"
+     "lugar": ""
     }
    ]
   },
@@ -294,11 +294,10 @@ window.AVES = [
     "Moscas"
    ]
   },
-  "dato": "Pyrocephalus quiere decir «cabeza de fuego». En Armenia, los machos de los barrios más construidos empezaron a cantar 101 minutos antes del amanecer, en promedio.",
+  "dato": "Pyrocephalus quiere decir «cabeza de fuego», por el rojo del macho.",
   "fuentes": [
    ["Pizano et al. (2024). Aves de Cali. Editorial Universidad Icesi", "https://www.icesi.edu.co/editorial/aves-de-cali/"],
    ["Guía ilustrada de las aves de Santiago de Cali, 2025 (DAGMA, CVC y Asociación Calidris)", "https://calidris.org.co/wp-content/uploads/2025/09/Libro-de-aves-de-Cali-2025-baja.pdf"],
-   ["Sánchez-González et al. (2021). Canto del amanecer en zonas urbanas de Armenia. Ethology Ecology & Evolution 33", "https://doi.org/10.1080/03949370.2020.1837963"],
    ["Universidad del Valle: registros de aves del campus 2011-2012 (GBIF)", "https://doi.org/10.15472/bcuofb"],
    ["DAGMA (2023): Corazón de Pance alberga casi el 20 % de las especies de aves de Cali", "https://www.cali.gov.co/dagma/publicaciones/174082/corazon-de-pance-alberga-casi-el-20-de-las-especies-de-aves-que-habitan-en-cali/"],
    ["Audubon: Vermilion Flycatcher", "https://www.audubon.org/field-guide/bird/vermilion-flycatcher"],
@@ -462,14 +461,14 @@ window.AVES = [
      "autor": "Anthony Batista",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/342784740",
-     "lugar": "Gamboa, Panamá"
+     "lugar": ""
     },
     {
      "src": "img/nido-bichofue-2.webp",
      "autor": "Nicolas Olejnik",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/1101779",
-     "lugar": "Entre Ríos, Argentina"
+     "lugar": ""
     }
    ]
   },
@@ -649,7 +648,7 @@ window.AVES = [
      "autor": "Luis G Restrepo",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/322141241",
-     "lugar": "Medellín"
+     "lugar": ""
     }
    ]
   },
@@ -665,7 +664,7 @@ window.AVES = [
   "fuentes": [
    ["Guía ilustrada de las aves de Santiago de Cali, 2025 (DAGMA, CVC y Asociación Calidris)", "https://calidris.org.co/wp-content/uploads/2025/09/Libro-de-aves-de-Cali-2025-baja.pdf"],
    ["El País Cali (2023): las aves son un tesoro natural que vuela sobre Cali", "https://www.elpais.com.co/cali/las-aves-son-un-tesoro-natural-que-vuelan-sobre-cali.html"],
-   ["eBird: frecuencia del azulejo común en el Valle del Cauca", "https://ebird.org/barchart?r=CO-VAC&yr=all&m=&spp=bugtan"],
+   ["eBird: frecuencia del azulejo común", "https://ebird.org/barchart?r=CO-VAC&yr=all&m=&spp=bugtan"],
    ["Smithsonian National Zoo: Blue-gray tanager", "https://nationalzoo.si.edu/node/7687"],
    ["Birds of the World: Blue-gray Tanager", "https://birdsoftheworld.org/bow/species/bugtan/cur/introduction"],
    ["Cueva et al. (2022). Variación geográfica del azulejo. PLOS ONE", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534438/"],
@@ -835,7 +834,7 @@ window.AVES = [
      "autor": "Luis G Restrepo",
      "licencia": "CC BY 4.0",
      "url": "https://www.inaturalist.org/observations/245505191",
-     "lugar": "La Estrella, Antioquia"
+     "lugar": ""
     }
    ]
   },

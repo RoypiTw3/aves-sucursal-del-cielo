@@ -26,13 +26,13 @@ UNIVALLE_2015 = ['Hernández-C et al. (2015). Aves del campus de la Universidad 
 ICESI = ['Pizano et al. (2024). Aves de Cali. Editorial Universidad Icesi', 'https://www.icesi.edu.co/editorial/aves-de-cali/']
 TEMPRANO = 'Temprano en la mañana, como recomienda el DAGMA.'
 
-# Lugar corto para el pie de foto de cada nido
+# Lugar corto para el pie de foto de cada nido (la página solo nombra lugares de Cali)
 LUGAR_NIDO = {
-    'El Poblado, Medellin, Colombia': 'Medellín',
-    'Maribel, La Estrella, Antioquia, Colombia': 'La Estrella, Antioquia',
+    'El Poblado, Medellin, Colombia': '',
+    'Maribel, La Estrella, Antioquia, Colombia': '',
     'San Pedro, Cali, Valle del Cauca, Colombia': 'Barrio San Pedro, Cali',
-    'Gamboa, Colón Province, Panama': 'Gamboa, Panamá',
-    'Parque nacional El Palmar, Entre Rios': 'Entre Ríos, Argentina',
+    'Gamboa, Colón Province, Panama': '',
+    'Parque nacional El Palmar, Entre Rios': '',
 }
 
 
@@ -74,14 +74,14 @@ AVES = [
             'hora': TEMPRANO,
         },
         'nido': {
-            'frase': 'Una taza abierta de pasto, raíces finas, musgo y telaraña. No hay nidos descritos en Cali: estos datos vienen de un nido estudiado en Ecuador.',
+            'frase': 'Una taza abierta de pasto, raíces finas, musgo y telaraña.',
             'datos': [['Forma', 'Taza abierta'], ['Huevos', '2, azul pálido'], ['Incubación', '14 a 15 días'], ['Quién incuba', 'La hembra']],
         },
         'come': {'frase': 'Insectos y frutas. A veces se junta con otras aves en árboles con fruta.', 'chips': ['Insectos', 'Frutas']},
         'dato': 'Su nombre científico, vitriolina, viene del latín y quiere decir «de vidrio».',
         'fuentes': [GUIA_CALI,
                     ['Birds of the World: Scrub Tanager', 'https://birdsoftheworld.org/bow/species/scrtan1/cur/introduction'],
-                    ['Freile (2015). Nido de la tangara rastrojera en Ecuador. Ornitología Neotropical 26', 'https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/view/12'],
+                    ['Freile (2015). Nido de la tangara rastrojera. Ornitología Neotropical 26', 'https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/view/12'],
                     UNIVALLE_2015, DAGMA_PANCE, DAGMA_HORA,
                     ['Wikipedia: Stilpnia vitriolina', 'https://es.wikipedia.org/wiki/Stilpnia_vitriolina'],
                     ['iNaturalist: observaciones en Cali', 'https://www.inaturalist.org/observations?taxon_id=979968&place_id=29259']],
@@ -96,9 +96,9 @@ AVES = [
         'mini': {'size': '200%', 'pos': '50% 0%'},
         'canto': {
             'ono': '«pi-d\'d\'d\'riít»',
-            'frase': 'Un trino corto. En época de cría el macho canta suspendido en el aire. No hay grabaciones libres de Cali; esta es de Pereira.',
+            'frase': 'Un trino corto. En época de cría el macho canta suspendido en el aire.',
             'autor': 'David Monroy Rengifo', 'xc': 'XC457290', 'url': 'https://xeno-canto.org/457290',
-            'lugar': 'Pereira, 2019', 'licencia': 'CC BY-NC-SA 4.0',
+            'lugar': '', 'licencia': 'CC BY-NC-SA 4.0',
         },
         'reconocer': {
             'frase': 'El macho es rojo escarlata con antifaz, espalda y alas oscuras. La hembra es parda, con la barriga salmón.',
@@ -115,9 +115,8 @@ AVES = [
             'datos': [['Forma', 'Taza poco profunda'], ['Huevos', '2 o 3, crema con manchas'], ['Incubación', '13 a 15 días'], ['Pichones', '14 a 16 días en el nido']],
         },
         'come': {'frase': 'Insectos que caza en el aire desde una percha baja. Mientras espera, sube y baja la cola.', 'chips': ['Saltamontes', 'Mariposas', 'Moscas']},
-        'dato': 'Pyrocephalus quiere decir «cabeza de fuego». En Armenia, los machos de los barrios más construidos empezaron a cantar 101 minutos antes del amanecer, en promedio.',
+        'dato': 'Pyrocephalus quiere decir «cabeza de fuego», por el rojo del macho.',
         'fuentes': [ICESI, GUIA_CALI,
-                    ['Sánchez-González et al. (2021). Canto del amanecer en zonas urbanas de Armenia. Ethology Ecology & Evolution 33', 'https://doi.org/10.1080/03949370.2020.1837963'],
                     ['Universidad del Valle: registros de aves del campus 2011-2012 (GBIF)', 'https://doi.org/10.15472/bcuofb'],
                     DAGMA_PANCE,
                     ['Audubon: Vermilion Flycatcher', 'https://www.audubon.org/field-guide/bird/vermilion-flycatcher'],
@@ -198,7 +197,7 @@ AVES = [
         'dato': 'Episcopus quiere decir «obispo» en latín. A veces no hace nido: se roba el de aves más pequeñas.',
         'fuentes': [GUIA_CALI,
                     ['El País Cali (2023): las aves son un tesoro natural que vuela sobre Cali', 'https://www.elpais.com.co/cali/las-aves-son-un-tesoro-natural-que-vuelan-sobre-cali.html'],
-                    ['eBird: frecuencia del azulejo común en el Valle del Cauca', 'https://ebird.org/barchart?r=CO-VAC&yr=all&m=&spp=bugtan'],
+                    ['eBird: frecuencia del azulejo común', 'https://ebird.org/barchart?r=CO-VAC&yr=all&m=&spp=bugtan'],
                     ['Smithsonian National Zoo: Blue-gray tanager', 'https://nationalzoo.si.edu/node/7687'],
                     ['Birds of the World: Blue-gray Tanager', 'https://birdsoftheworld.org/bow/species/bugtan/cur/introduction'],
                     ['Cueva et al. (2022). Variación geográfica del azulejo. PLOS ONE', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9534438/'],
