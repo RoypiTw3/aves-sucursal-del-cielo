@@ -18,7 +18,7 @@ window.AVES = [
     "c": [60, 22, 56],
     "m": {
      "cx": 0.58,
-     "w": 0.62
+     "w": 0.621
     },
     "d": {
      "x": 30,
@@ -32,7 +32,7 @@ window.AVES = [
     "c": [27, 64, 46],
     "m": {
      "cx": 0.27,
-     "w": 0.46,
+     "w": 0.461,
      "vy": 0.1
     },
     "d": {
@@ -72,7 +72,7 @@ window.AVES = [
    "licencia": "CC BY-NC-ND 2.5, usada sin modificar",
    "src": "audio/tangara-rastrojera.mp3",
    "dur": 6.7,
-   "picos": [0.42, 0.44, 0.45, 0.44, 0.85, 0.54, 0.67, 0.52, 0.49, 0.5, 0.51, 0.54, 0.51, 0.52, 0.5, 0.44, 0.52, 0.49, 0.65, 0.49, 0.62, 0.51, 0.58, 0.51, 0.59, 0.57, 0.52, 0.5, 0.53, 0.49, 0.61, 0.53, 0.61, 0.57, 1.0, 0.99, 0.58, 0.88, 0.56, 0.62, 0.81, 0.47, 0.49, 0.52, 0.66, 0.5, 0.66, 0.5, 0.48, 0.77, 0.49, 0.49, 0.48, 0.84, 0.51, 0.47]
+   "picos": [0.42, 0.44, 0.45, 0.44, 0.85, 0.54, 0.67, 0.52, 0.49, 0.5, 0.51, 0.54, 0.51, 0.52, 0.5, 0.44, 0.52, 0.49, 0.65, 0.49, 0.62, 0.51, 0.58, 0.51, 0.59, 0.57, 0.52, 0.5, 0.53, 0.49, 0.61, 0.53, 0.61, 0.57, 1, 0.99, 0.58, 0.88, 0.56, 0.62, 0.81, 0.47, 0.49, 0.52, 0.66, 0.5, 0.66, 0.5, 0.48, 0.77, 0.49, 0.49, 0.48, 0.84, 0.51, 0.47]
   },
   "reconocer": {
    "frase": "Coronilla color óxido, antifaz negro y cuerpo gris plateado. Alas y cola con bordes verde azulados.",
@@ -121,8 +121,8 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/tangara-rastrojera-1.webp",
-    "ar": 2.0408,
+    "src": "img/tangara-rastrojera-1.webp?v=2",
+    "ar": 1.8367,
     "autor": "Paul Hoekman",
     "licencia": "CC BY 4.0",
     "url": "https://www.inaturalist.org/observations/328758826",
@@ -131,8 +131,8 @@ window.AVES = [
     "alt": "Tangara rastrojera"
    },
    {
-    "src": "img/tangara-rastrojera-2.webp",
-    "ar": 1.2839,
+    "src": "img/tangara-rastrojera-2.webp?v=2",
+    "ar": 1.2552,
     "autor": "Don Marsille",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/203880787",
@@ -141,8 +141,8 @@ window.AVES = [
     "alt": "Tangara rastrojera"
    },
    {
-    "src": "img/tangara-rastrojera-3.webp",
-    "ar": 1.6484,
+    "src": "img/tangara-rastrojera-3.webp?v=2",
+    "ar": 1.5845,
     "autor": "Sebastián Pardo",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/43808422",
@@ -154,7 +154,7 @@ window.AVES = [
   "ilus": [
    {
     "src": "ilus/tangara-rastrojera-vuelo.svg",
-    "ar": 1.0
+    "ar": 1
    },
    {
     "src": "ilus/tangara-rastrojera-posado.svg",
@@ -169,9 +169,7 @@ window.AVES = [
  {
   "id": "pechirrojo",
   "corto": "Pechirrojo",
-  "titulo": [
-   "Pechirrojo"
-  ],
+  "titulo": ["Pechirrojo"],
   "nombre": "Pechirrojo",
   "cientifico": "Pyrocephalus rubinus",
   "g": "o",
@@ -182,15 +180,15 @@ window.AVES = [
    {
     "f": 0,
     "sp": 0.9,
-    "c": [60, 22, 56],
+    "c": [60, 22, 64],
     "m": {
      "cx": 0.56,
-     "w": 0.6
+     "w": 0.69
     },
     "d": {
      "x": 30,
      "y": 21,
-     "w": 18
+     "w": 20.7
     }
    },
    {
@@ -211,16 +209,16 @@ window.AVES = [
    {
     "f": 2,
     "sp": 1.25,
-    "c": [72, 75, 46],
+    "c": [72, 75, 54],
     "m": {
      "cx": 0.74,
-     "w": 0.46,
+     "w": 0.54,
      "vy": 0.9
     },
     "d": {
      "x": 80,
      "y": 67,
-     "w": 15
+     "w": 17.6
     }
    }
   ],
@@ -238,8 +236,8 @@ window.AVES = [
    "lugar": "",
    "licencia": "CC BY-NC-SA 4.0",
    "src": "audio/pechirrojo.mp3",
-   "dur": 24.0,
-   "picos": [0.38, 0.69, 0.71, 0.68, 0.85, 0.79, 0.6, 0.58, 0.75, 0.56, 0.62, 0.86, 0.74, 0.58, 0.56, 0.67, 0.68, 0.56, 0.65, 0.56, 0.57, 0.58, 0.7, 0.72, 0.56, 0.58, 0.57, 0.58, 0.62, 0.62, 0.61, 0.74, 0.74, 0.77, 0.65, 0.81, 0.75, 0.65, 0.63, 0.62, 0.65, 0.63, 0.65, 0.6, 0.81, 0.61, 0.6, 0.81, 0.82, 1.0, 0.73, 0.7, 0.66, 0.91, 0.59, 0.35]
+   "dur": 24,
+   "picos": [0.38, 0.69, 0.71, 0.68, 0.85, 0.79, 0.6, 0.58, 0.75, 0.56, 0.62, 0.86, 0.74, 0.58, 0.56, 0.67, 0.68, 0.56, 0.65, 0.56, 0.57, 0.58, 0.7, 0.72, 0.56, 0.58, 0.57, 0.58, 0.62, 0.62, 0.61, 0.74, 0.74, 0.77, 0.65, 0.81, 0.75, 0.65, 0.63, 0.62, 0.65, 0.63, 0.65, 0.6, 0.81, 0.61, 0.6, 0.81, 0.82, 1, 0.73, 0.7, 0.66, 0.91, 0.59, 0.35]
   },
   "reconocer": {
    "frase": "El macho es rojo escarlata con antifaz, espalda y alas oscuras. La hembra es parda, con la barriga salmón.",
@@ -288,11 +286,7 @@ window.AVES = [
   },
   "come": {
    "frase": "Insectos que caza en el aire desde una percha baja. Mientras espera, sube y baja la cola.",
-   "chips": [
-    "Saltamontes",
-    "Mariposas",
-    "Moscas"
-   ]
+   "chips": ["Saltamontes", "Mariposas", "Moscas"]
   },
   "dato": "Pyrocephalus quiere decir «cabeza de fuego», por el rojo del macho.",
   "fuentes": [
@@ -307,17 +301,17 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/pechirrojo-1.webp",
-    "ar": 1.364,
-    "autor": "Juan Sangiovanni",
+    "src": "img/pechirrojo-1.webp?v=2",
+    "ar": 0.76,
+    "autor": "beto_ortiz_m",
     "licencia": "CC BY-NC 4.0",
-    "url": "https://www.inaturalist.org/observations/145611293",
+    "url": "https://www.inaturalist.org/observations/347108604",
     "fuente": "iNaturalist",
     "lugar": "Cali",
     "alt": "Pechirrojo"
    },
    {
-    "src": "img/pechirrojo-2.webp",
+    "src": "img/pechirrojo-2.webp?v=2",
     "ar": 1.0152,
     "autor": "Tim Forrester",
     "licencia": "CC BY-NC 4.0",
@@ -327,8 +321,8 @@ window.AVES = [
     "alt": "Pechirrojo"
    },
    {
-    "src": "img/pechirrojo-3.webp",
-    "ar": 0.5146,
+    "src": "img/pechirrojo-3.webp?v=2",
+    "ar": 0.6015,
     "autor": "Juan Daniel Salazar T",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/84107401",
@@ -355,9 +349,7 @@ window.AVES = [
  {
   "id": "bichofue",
   "corto": "Bichofué",
-  "titulo": [
-   "Bichofué"
-  ],
+  "titulo": ["Bichofué"],
   "nombre": "Bichofué",
   "cientifico": "Pitangus sulphuratus",
   "g": "o",
@@ -371,7 +363,7 @@ window.AVES = [
     "c": [60, 22, 56],
     "m": {
      "cx": 0.62,
-     "w": 0.5
+     "w": 0.501
     },
     "d": {
      "x": 31,
@@ -382,16 +374,16 @@ window.AVES = [
    {
     "f": 1,
     "sp": 1.1,
-    "c": [27, 64, 46],
+    "c": [27, 64, 53],
     "m": {
      "cx": 0.25,
-     "w": 0.42,
+     "w": 0.48,
      "vy": 0.1
     },
     "d": {
      "x": 9,
      "y": 66,
-     "w": 11
+     "w": 12.6
     }
    },
    {
@@ -400,13 +392,13 @@ window.AVES = [
     "c": [72, 75, 46],
     "m": {
      "cx": 0.74,
-     "w": 0.46,
+     "w": 0.463,
      "vy": 0.8
     },
     "d": {
      "x": 80,
      "y": 66,
-     "w": 13
+     "w": 13.1
     }
    }
   ],
@@ -425,7 +417,7 @@ window.AVES = [
    "licencia": "CC BY-NC-SA 4.0",
    "src": "audio/bichofue.mp3",
    "dur": 9.4,
-   "picos": [0.38, 0.67, 0.65, 0.9, 1.0, 0.82, 0.66, 0.7, 0.7, 0.71, 0.74, 0.69, 0.66, 0.69, 0.78, 0.74, 0.71, 0.7, 0.69, 0.65, 0.65, 0.69, 0.65, 0.67, 0.63, 0.59, 0.64, 0.6, 0.6, 0.56, 0.53, 0.69, 0.62, 0.63, 0.64, 0.65, 0.69, 0.63, 0.69, 0.66, 0.7, 0.74, 0.75, 0.79, 0.79, 0.76, 0.77, 0.74, 0.98, 1.0, 0.97, 0.68, 0.6, 0.47, 0.36, 0.23]
+   "picos": [0.38, 0.67, 0.65, 0.9, 1, 0.82, 0.66, 0.7, 0.7, 0.71, 0.74, 0.69, 0.66, 0.69, 0.78, 0.74, 0.71, 0.7, 0.69, 0.65, 0.65, 0.69, 0.65, 0.67, 0.63, 0.59, 0.64, 0.6, 0.6, 0.56, 0.53, 0.69, 0.62, 0.63, 0.64, 0.65, 0.69, 0.63, 0.69, 0.66, 0.7, 0.74, 0.75, 0.79, 0.79, 0.76, 0.77, 0.74, 0.98, 1, 0.97, 0.68, 0.6, 0.47, 0.36, 0.23]
   },
   "reconocer": {
    "frase": "Pecho amarillo, espalda café y una ceja blanca ancha sobre un antifaz negro. El sirirí se le parece, pero no tiene la ceja blanca.",
@@ -474,12 +466,7 @@ window.AVES = [
   },
   "come": {
    "frase": "De todo: insectos, frutas, lagartijas y hasta pececitos que saca del agua lanzándose en picada.",
-   "chips": [
-    "Insectos",
-    "Frutas",
-    "Lagartijas",
-    "Peces"
-   ]
+   "chips": ["Insectos", "Frutas", "Lagartijas", "Peces"]
   },
   "dato": "Fue la mascota de los Juegos Mundiales Cali 2013, con el nombre «Bichofué Gritón».",
   "fuentes": [
@@ -496,8 +483,8 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/bichofue-1.webp",
-    "ar": 1.0976,
+    "src": "img/bichofue-1.webp?v=2",
+    "ar": 1.0843,
     "autor": "Mateo Hernandez Schmidt",
     "licencia": "CC BY-NC-SA 4.0",
     "url": "https://www.inaturalist.org/observations/18155079",
@@ -506,8 +493,8 @@ window.AVES = [
     "alt": "Bichofué"
    },
    {
-    "src": "img/bichofue-2.webp",
-    "ar": 0.6278,
+    "src": "img/bichofue-2.webp?v=2",
+    "ar": 0.7167,
     "autor": "gabovinasco1",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/146978273",
@@ -516,8 +503,8 @@ window.AVES = [
     "alt": "Bichofué"
    },
    {
-    "src": "img/bichofue-3.webp",
-    "ar": 0.7422,
+    "src": "img/bichofue-3.webp?v=2",
+    "ar": 0.7456,
     "autor": "Oleg Rouvinski Vasilieva",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/342630247",
@@ -558,12 +545,12 @@ window.AVES = [
     "c": [60, 22, 56],
     "m": {
      "cx": 0.56,
-     "w": 0.66
+     "w": 0.663
     },
     "d": {
      "x": 30,
      "y": 21,
-     "w": 20
+     "w": 20.1
     }
    },
    {
@@ -572,28 +559,28 @@ window.AVES = [
     "c": [27, 64, 46],
     "m": {
      "cx": 0.27,
-     "w": 0.46,
+     "w": 0.462,
      "vy": 0.1
     },
     "d": {
      "x": 9,
      "y": 68,
-     "w": 14
+     "w": 14.1
     }
    },
    {
     "f": 2,
     "sp": 1.25,
-    "c": [72, 75, 46],
+    "c": [72, 75, 51],
     "m": {
      "cx": 0.7,
-     "w": 0.56,
+     "w": 0.618,
      "vy": 0.95
     },
     "d": {
      "x": 79,
      "y": 70,
-     "w": 22
+     "w": 24.3
     }
    }
   ],
@@ -612,7 +599,7 @@ window.AVES = [
    "licencia": "CC BY-NC-SA 4.0",
    "src": "audio/azulejo.mp3",
    "dur": 15.4,
-   "picos": [0.62, 0.75, 0.82, 0.77, 0.8, 0.78, 0.8, 0.86, 0.83, 0.82, 0.77, 0.8, 0.92, 0.75, 0.82, 0.8, 0.84, 0.87, 0.79, 0.84, 0.78, 0.77, 0.78, 0.95, 0.89, 0.79, 0.81, 0.88, 0.78, 0.76, 0.85, 0.81, 0.79, 0.85, 0.91, 0.83, 0.85, 0.86, 1.0, 0.84, 0.88, 0.91, 0.82, 0.93, 0.95, 0.85, 0.91, 0.89, 0.85, 0.9, 0.83, 0.86, 0.86, 0.73, 0.56, 0.37]
+   "picos": [0.62, 0.75, 0.82, 0.77, 0.8, 0.78, 0.8, 0.86, 0.83, 0.82, 0.77, 0.8, 0.92, 0.75, 0.82, 0.8, 0.84, 0.87, 0.79, 0.84, 0.78, 0.77, 0.78, 0.95, 0.89, 0.79, 0.81, 0.88, 0.78, 0.76, 0.85, 0.81, 0.79, 0.85, 0.91, 0.83, 0.85, 0.86, 1, 0.84, 0.88, 0.91, 0.82, 0.93, 0.95, 0.85, 0.91, 0.89, 0.85, 0.9, 0.83, 0.86, 0.86, 0.73, 0.56, 0.37]
   },
   "reconocer": {
    "frase": "Gris azulado claro, con alas y cola de azul más fuerte. En Cali tiene el hombro azul brillante.",
@@ -654,11 +641,7 @@ window.AVES = [
   },
   "come": {
    "frase": "Sobre todo frutas; también néctar e insectos. En Cali llega a comederos con banano o guayaba.",
-   "chips": [
-    "Frutas",
-    "Néctar",
-    "Insectos"
-   ]
+   "chips": ["Frutas", "Néctar", "Insectos"]
   },
   "dato": "Episcopus quiere decir «obispo» en latín. A veces no hace nido: se roba el de aves más pequeñas.",
   "fuentes": [
@@ -673,8 +656,8 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/azulejo-1.webp",
-    "ar": 2.3196,
+    "src": "img/azulejo-1.webp?v=2",
+    "ar": 1.9027,
     "autor": "Don Marsille",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/204455473",
@@ -683,8 +666,8 @@ window.AVES = [
     "alt": "Azulejo común"
    },
    {
-    "src": "img/azulejo-2.webp",
-    "ar": 0.8222,
+    "src": "img/azulejo-2.webp?v=2",
+    "ar": 0.8233,
     "autor": "Oleg Rouvinski Vasilieva",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/356123224",
@@ -693,8 +676,8 @@ window.AVES = [
     "alt": "Azulejo común"
    },
    {
-    "src": "img/azulejo-3.webp",
-    "ar": 0.4544,
+    "src": "img/azulejo-3.webp?v=2",
+    "ar": 0.4989,
     "autor": "Oleg Rouvinski Vasilieva",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/342630741",
@@ -706,7 +689,7 @@ window.AVES = [
   "ilus": [
    {
     "src": "ilus/azulejo-vuelo.svg",
-    "ar": 1.0
+    "ar": 1
    },
    {
     "src": "ilus/azulejo-posado.svg",
@@ -721,9 +704,7 @@ window.AVES = [
  {
   "id": "espatulilla",
   "corto": "Espatulilla",
-  "titulo": [
-   "Espatulilla"
-  ],
+  "titulo": ["Espatulilla"],
   "nombre": "Espatulilla",
   "cientifico": "Todirostrum cinereum",
   "g": "a",
@@ -737,7 +718,7 @@ window.AVES = [
     "c": [60, 22, 56],
     "m": {
      "cx": 0.58,
-     "w": 0.5
+     "w": 0.501
     },
     "d": {
      "x": 30,
@@ -748,16 +729,16 @@ window.AVES = [
    {
     "f": 1,
     "sp": 1.1,
-    "c": [27, 64, 46],
+    "c": [27, 64, 53],
     "m": {
      "cx": 0.27,
-     "w": 0.44,
+     "w": 0.506,
      "vy": 0.1
     },
     "d": {
      "x": 9,
      "y": 67,
-     "w": 13
+     "w": 15
     }
    },
    {
@@ -791,7 +772,7 @@ window.AVES = [
    "licencia": "CC BY-NC-SA 4.0",
    "src": "audio/espatulilla.mp3",
    "dur": 17.9,
-   "picos": [0.12, 0.55, 0.89, 0.63, 0.68, 0.75, 0.67, 0.68, 0.66, 0.59, 0.77, 0.63, 0.7, 0.75, 0.69, 0.67, 0.86, 0.82, 0.73, 0.7, 0.66, 0.85, 0.74, 0.77, 0.9, 0.81, 0.9, 1.0, 0.9, 0.97, 0.92, 0.84, 0.99, 0.81, 0.79, 0.94, 0.68, 0.78, 0.94, 0.69, 0.77, 0.92, 0.72, 0.73, 0.74, 0.86, 0.87, 0.93, 0.96, 0.95, 0.99, 0.96, 0.85, 0.88, 0.65, 0.36]
+   "picos": [0.12, 0.55, 0.89, 0.63, 0.68, 0.75, 0.67, 0.68, 0.66, 0.59, 0.77, 0.63, 0.7, 0.75, 0.69, 0.67, 0.86, 0.82, 0.73, 0.7, 0.66, 0.85, 0.74, 0.77, 0.9, 0.81, 0.9, 1, 0.9, 0.97, 0.92, 0.84, 0.99, 0.81, 0.79, 0.94, 0.68, 0.78, 0.94, 0.69, 0.77, 0.92, 0.72, 0.73, 0.74, 0.86, 0.87, 0.93, 0.96, 0.95, 0.99, 0.96, 0.85, 0.88, 0.65, 0.36]
   },
   "reconocer": {
    "frase": "Muy pequeña: cara negra, barriga amarilla, ojo claro y pico largo y plano. Salta de lado con la cola parada.",
@@ -840,11 +821,7 @@ window.AVES = [
   },
   "come": {
    "frase": "Insectos y arañas que atrapa en las hojas; a veces frutas.",
-   "chips": [
-    "Insectos",
-    "Arañas",
-    "Frutas"
-   ]
+   "chips": ["Insectos", "Arañas", "Frutas"]
   },
   "dato": "Cuando atrapa un insecto, su pico hace un chasquido que se alcanza a oír.",
   "fuentes": [
@@ -859,8 +836,8 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/espatulilla-1.webp",
-    "ar": 1.6187,
+    "src": "img/espatulilla-1.webp?v=2",
+    "ar": 1.528,
     "autor": "Maria Dolores Heredia",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/114178074",
@@ -869,18 +846,18 @@ window.AVES = [
     "alt": "Espatulilla"
    },
    {
-    "src": "img/espatulilla-2.webp",
-    "ar": 1.072,
-    "autor": "Tim Forrester",
+    "src": "img/espatulilla-2.webp?v=2",
+    "ar": 0.8196,
+    "autor": "Oleg Rouvinski Vasilieva",
     "licencia": "CC BY-NC 4.0",
-    "url": "https://www.inaturalist.org/observations/152691325",
+    "url": "https://www.inaturalist.org/observations/331588519",
     "fuente": "iNaturalist",
     "lugar": "Cali",
     "alt": "Espatulilla"
    },
    {
-    "src": "img/espatulilla-3.webp",
-    "ar": 0.9322,
+    "src": "img/espatulilla-3.webp?v=2",
+    "ar": 0.8071,
     "autor": "Nicolás Jiménez B.",
     "licencia": "CC BY-NC 4.0",
     "url": "https://www.inaturalist.org/observations/85978307",
@@ -909,5 +886,5 @@ window.PROYECTO = {
  "nombre": "Aves de la sucursal del cielo",
  "lugar": "Cali, Colombia",
  "intro": ["Cali es una ciudad de aves: en su zona urbana y sus alrededores se han reportado más de 300 especies, según la Guía ilustrada de las aves de Santiago de Cali (2025).", "Esta página presenta cinco aves que viven en Cali todo el año: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas."],
- "creditos": "Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. Todo se usa según sus licencias Creative Commons y sin fines comerciales. A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. Las figuras de papel de la portada son ilustraciones hechas para esta página."
+ "creditos": "Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. Todo se usa según sus licencias Creative Commons y sin fines comerciales. A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. Las ramas donde se paran las aves se armaron con la corteza de la rama de la foto del bichofué de Oleg Rouvinski Vasilieva (iNaturalist, CC BY-NC 4.0)."
 };

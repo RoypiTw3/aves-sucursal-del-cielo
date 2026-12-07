@@ -46,7 +46,7 @@ def main():
             '<article style="background:' + it['tarjeta'] + '">' + foto
             + '<div class="tx"><h2>' + html.escape(it['nombre']) + '</h2><p class="sc">' + html.escape(it['cientifico']) + '</p></div>'
             + '<div class="qr">' + svg + '</div><p class="ins">' + texto + '</p>'
-            + '<p class="url">' + html.escape(it['url']) + '</p></article>')
+            + '<p class="url">' + html.escape(it['url'].split('://', 1)[-1]).replace('/#/', '<wbr>/#/') + '</p></article>')
         print('QR', it['id'], it['url'])
     hoja = """<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Códigos QR · Aves de la sucursal del cielo</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400&display=swap">
@@ -61,7 +61,7 @@ h2{margin:0;font-weight:500;font-size:7mm;line-height:1.05;max-width:52mm;letter
 .qr{margin-top:auto;align-self:flex-start;background:#fff;border-radius:3mm;padding:3mm}
 .qr svg{display:block;width:34mm;height:34mm}
 .ins{position:absolute;left:50mm;bottom:20mm;margin:0;font-weight:500;font-size:4mm;max-width:30mm;line-height:1.25}
-.url{position:absolute;left:50mm;bottom:8mm;margin:0;font-size:2.3mm;opacity:.6;max-width:36mm;overflow-wrap:anywhere}
+.url{position:absolute;left:50mm;bottom:8mm;margin:0;font-size:2.3mm;opacity:.6;max-width:36mm;overflow-wrap:normal;white-space:normal}
 @media print{body{background:none}main{margin:0 auto}}
 </style></head><body><main>""" + ''.join(tarjetas) + '</main></body></html>'
     with open(os.path.join(SALIDA, 'hoja.html'), 'w') as fh:

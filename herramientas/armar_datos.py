@@ -253,8 +253,7 @@ PROYECTO = {
     ],
     'creditos': 'Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. '
                 'Todo se usa según sus licencias Creative Commons y sin fines comerciales. '
-                'A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. '
-                'Las figuras de papel de la portada son ilustraciones hechas para esta página.',
+                'A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original.',
 }
 
 

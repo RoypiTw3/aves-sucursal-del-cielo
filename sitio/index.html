@@ -253,7 +253,7 @@ html:not(.m) .otras .wrap{max-width:1080px}
 <div id="live" class="sr" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="datos.js"></script>
+<script src="datos.js?v=2"></script>
 <script>
 (() => {
 'use strict';
@@ -291,6 +291,8 @@ const AUTO = 6000;
 const mouse = { x: 0, y: 0 };
 
 /* ---------- Construcción del escenario ---------- */
+// false: la portada muestra las fotos reales de las aves (recortadas), no las figuras de papel
+const USAR_ILUS = false;
 const layB = $('#lb'), layT = $('#lt'), layF = $('#lf');
 const slides = A.map((a, i) => {
   const t = doc.createElement('div');
@@ -298,8 +300,8 @@ const slides = A.map((a, i) => {
   t.innerHTML = a.titulo.map(l => '<span class="ln">' + esc(l) + '</span>').join('') + '<span class="sci">' + esc(a.cientifico) + '</span>';
   layT.appendChild(t);
   const objs = a.objs.map((o, k) => {
-    // En la portada van las ilustraciones de papel; si no existen, las fotos
-    const f = a.fotos[o.f], il = a.ilus && a.ilus[k];
+    // En la portada van las fotos reales; las figuras de papel solo si USAR_ILUS es true
+    const f = a.fotos[o.f], il = USAR_ILUS && a.ilus && a.ilus[k];
     const el = doc.createElement('div'); el.className = 'obj' + (il && il.flip ? ' flip' : '');
     const img = doc.createElement('img'); img.alt = ''; img.draggable = false; img.decoding = 'async'; img.dataset.src = il ? il.src : f.src;
     el.appendChild(img);
@@ -337,7 +339,7 @@ function tabsSet(i, instant) {
 
 /* ---------- Isla ---------- */
 const avStyle = a => {
-  const m = a.mini || {};
+  const m = USAR_ILUS ? (a.mini || {}) : { src: 'img/' + a.id + '-mini.webp?v=2', size: '92%', pos: '50% 55%' };
   return 'background-color:' + a.tarjeta + ';background-image:url(\'' + (m.src || a.fotos[0].src) + '\');background-size:' + (m.size || 'cover') + ';background-position:' + (m.pos || 'center');
 };
 if (ISLA === 'abajo') {
