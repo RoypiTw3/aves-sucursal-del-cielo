@@ -888,3 +888,130 @@ window.PROYECTO = {
  "intro": ["Cali es una ciudad de aves: en su zona urbana y sus alrededores se han reportado más de 300 especies, según la Guía ilustrada de las aves de Santiago de Cali (2025).", "Esta página presenta cinco aves que viven en Cali todo el año: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas."],
  "creditos": "Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. Todo se usa según sus licencias Creative Commons y sin fines comerciales. A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. Las ramas donde se paran las aves se armaron con la corteza de la rama de la foto del bichofué de Oleg Rouvinski Vasilieva (iNaturalist, CC BY-NC 4.0)."
 };
+window.HISTORIA = {
+ "id": "tejeduria",
+ "corto": "Tejeduría",
+ "titulo": ["Tejeduría"],
+ "nombre": "Tejeduría",
+ "cientifico": "Historia del oficio",
+ "etiqueta": "Del hilo a la filigrana",
+ "fondo": "#E6D8C3",
+ "tarjeta": "#F1E8DA",
+ "mini": "img/filigrana-mini.svg",
+ "intro": "Tejer es uno de los oficios más antiguos de la humanidad. Este es un recorrido corto, de las primeras cuerdas a la filigrana de plata con la que se hicieron estas aves.",
+ "objs": [
+  {
+   "f": 0,
+   "sp": 0.9,
+   "c": [52, 30, 30],
+   "m": {
+    "cx": 0.5,
+    "w": 0.26
+   },
+   "d": {
+    "x": 30,
+    "y": 22,
+    "w": 8
+   }
+  },
+  {
+   "f": 1,
+   "sp": 1.1,
+   "c": [30, 70, 48],
+   "m": {
+    "cx": 0.3,
+    "w": 0.46,
+    "vy": 0.25
+   },
+   "d": {
+    "x": 9,
+    "y": 68,
+    "w": 15
+   }
+  },
+  {
+   "f": 2,
+   "sp": 1.25,
+   "c": [74, 70, 34],
+   "m": {
+    "cx": 0.75,
+    "w": 0.32,
+    "vy": 0.8
+   },
+   "d": {
+    "x": 80,
+    "y": 66,
+    "w": 10
+   }
+  }
+ ],
+ "fotos": [
+  {
+   "src": "img/filigrana-1.svg",
+   "ar": 0.4839,
+   "alt": "Adorno de filigrana en forma de pluma"
+  },
+  {
+   "src": "img/filigrana-2.svg",
+   "ar": 1.4,
+   "alt": "Adorno de filigrana en espiral"
+  },
+  {
+   "src": "img/filigrana-3.svg",
+   "ar": 0.7895,
+   "alt": "Adorno de filigrana en forma de gota"
+  }
+ ],
+ "capitulos": [
+  {
+   "icono": "hilo",
+   "titulo": "Las primeras cuerdas",
+   "texto": ["La cuerda más antigua que se conoce tiene más de 40.000 años. Es un cordel de tres cabos hecho con fibra de corteza. Apareció pegado a una piedra tallada en el sur de Francia y se atribuye a los neandertales.", "En una cueva de Georgia, en el Cáucaso, se hallaron fibras de lino silvestre de unos 34.000 años. Algunas estaban torcidas como hilo y otras estaban teñidas. En la actual República Checa hay restos de tejidos y cestería de hace unos 26.000 años.", "Las telas casi nunca sobreviven, así que mucho de lo que se sabe sale de las herramientas: el huso, la vara donde se enrolla el hilo, y el volante, la pieza que le da peso para que gire."]
+  },
+  {
+   "icono": "telar",
+   "titulo": "El telar",
+   "texto": ["En América el tejido también es muy antiguo: en una cueva de los Andes del Perú hay telas y cordeles de entre 11.000 y 12.000 años, que pudieron ser bolsas, canastos o esteras.", "La imagen más antigua de un telar horizontal está pintada en un plato de cerámica egipcio de hacia el año 4400 antes de Cristo. El telar cruza dos grupos de hilos: unos quedan tensos y los otros pasan por encima y por debajo de ellos."]
+  },
+  {
+   "icono": "manos",
+   "titulo": "Tejer en esta tierra",
+   "texto": ["En Colombia se conservan pocos tejidos de antes de la llegada de los españoles: la humedad del suelo los destruye y muchos los sacaron los guaqueros. Lo que sí se sabe es que primero se tejieron fibras duras para hacer cestos, y después hilos de algodón y de fique. Con el fique se hacían cuerdas y mochilas.", "Los telares eran marcos de cuatro varas, que se ponían de pie, acostados o inclinados, como el telar de cintura. Una tela servía para envolver a los muertos y mostrar el rango de una persona, y también como moneda, tributo, ofrenda, dote o trueque. Los muiscas, por ejemplo, tejían mantas de algodón.", "El oficio sigue vivo. Las mujeres zenúes trenzan la caña flecha, que en 2025 fue declarada patrimonio cultural inmaterial de Colombia. Las mujeres wayuu tejen mochilas con símbolos que se heredan por la línea de la madre."]
+  },
+  {
+   "icono": "nudo",
+   "titulo": "Tejer con nudos: el macramé",
+   "texto": ["El macramé no necesita telar: el tejido se arma solo con nudos. Su origen se relaciona con los tejedores árabes, que anudaban los hilos sobrantes en el borde de toallas, chales y velos para hacer flecos. Ellos llamaban miqrama a esa tela adornada. Otra explicación dice que la palabra llegó a Europa desde el turco makrama, que quiere decir servilleta o toalla.", "Los marineros lo trabajaron por mucho tiempo para cubrir mangos de cuchillos, botellas y partes del barco. Su época más popular fue el siglo XIX, cuando adornaba manteles, cubrecamas y cortinas; en 1882 salió un libro muy conocido para aprender a hacerlo.", "En Colombia, la correa de la mochila wayuu, llamada osonuchi, es un macramé decorativo que tejen los hombres."]
+  },
+  {
+   "icono": "espiral",
+   "titulo": "Tejer con plata: la filigrana",
+   "texto": ["La palabra filigrana viene del latín filum, hilo, y granum, grano. Son hilos de metal torcidos y bolitas diminutas, soldados entre sí.", "Las piezas más antiguas que se conocen tienen unos 4.500 años: entre ellas, la vaina de oro de una daga hallada en las tumbas reales de Mesopotamia, en el actual Irak. En la Edad Media la trabajaban los moros en España, y de ahí llegó con los españoles a América, donde se juntó con el saber de los orfebres indígenas.", "Cerca de Cali, en la región Calima, entre el año 500 antes de Cristo y el 1000 después de Cristo, los orfebres ya fundían el metal para hacer alambres, bolitas y espirales que luego soldaban, con una técnica parecida a la filigrana. Muchas de esas piezas se pueden ver hoy en Cali, en el Museo del Oro Calima del Banco de la República.", "Para hacer filigrana, el metal se funde y se estira por la hilera hasta sacar hilos de menos de un milímetro. Dos hilos se tuercen juntos, se arma un marco con la forma de la pieza y se rellena con figuras que los filigranistas llaman caracoles, culebrilla o trenza. Todo se suelda al final."]
+  },
+  {
+   "icono": "dato",
+   "dato": true,
+   "titulo": "Del hilo al ave",
+   "texto": ["Por eso a la filigrana le dicen encaje de metal o tejido de oro y plata. Las esculturas de esta muestra siguen ese camino: hilos de plata muy delgados, enrollados en espirales y soldados uno a uno hasta tomar la forma de las aves de Cali."]
+  }
+ ],
+ "fuentes": [
+  ["CNRS (2020): un cordel neandertal, la prueba más antigua de tecnología textil", "https://www.cnrs.fr/en/press/neanderthal-cord-weaver"],
+  ["Harvard Gazette (2009): las fibras más antiguas que se conocen", "https://news.harvard.edu/gazette/story/2009/09/oldest-known-fibers-discovered/"],
+  ["Antiquity: tejidos y cestería de hace unos 26.000 años en Pavlov I", "https://www.cambridge.org/core/journals/antiquity/article/upper-palaeolithic-fibre-technology-interlaced-woven-finds-from-pavlov-i-czech-republic-c-26000-years-ago/CD78BC4A39E2DD6958ACA29BA1BA30DA"],
+  ["Wikipedia: Textile (el huso y el volante)", "https://en.wikipedia.org/wiki/Textile"],
+  ["ScienceDaily (2011): telas y cordeles de 12.000 años en los Andes", "https://www.sciencedaily.com/releases/2011/04/110413121008.htm"],
+  ["Wikipedia: Loom (el telar)", "https://en.wikipedia.org/wiki/Loom"],
+  ["Tavera de Téllez: tejidos precolombinos en Colombia. Historia Crítica, Universidad de los Andes", "https://revistas.uniandes.edu.co/index.php/hiscrit/article/download/3752/2995/19221"],
+  ["UCOarte: las mantas muiscas", "https://journals.uco.es/ucoarte/article/download/9477/8974/10776"],
+  ["Radio Nacional de Colombia (2025): el trenzado zenú de caña flecha, patrimonio cultural inmaterial", "https://www.radionacional.co/cultura/trenzado-de-cana-flecha-de-los-zenu-es-declarado-patrimonio-cultural-inmaterial-en-colombia"],
+  ["Smithsonian Folklife Festival: la comunidad wayuu", "https://festival-marketplace.si.edu/wayuu-community-r4-a14142"],
+  ["Wikipedia: Macramé", "https://en.wikipedia.org/wiki/Macram%C3%A9"],
+  ["Wikipedia: Filigree (la filigrana)", "https://en.wikipedia.org/wiki/Filigree"],
+  ["Penn Museum: vaina de daga en filigrana de las tumbas reales de Mesopotamia", "https://collections.penn.museum/collections/object/188952"],
+  ["Plazas y Falchetti: la orfebrería de la región Calima. Boletín Museo del Oro", "https://publicaciones.banrepcultural.org/index.php/bmo/article/download/7269/7533/14762"],
+  ["Wikipedia: Museo del Oro Calima", "https://en.wikipedia.org/wiki/Calima_Gold_Museum"],
+  ["Artesanías de Colombia (2026): cuando el oro se vuelve encaje", "https://artesaniasdecolombia.com.co/PortalAC/Noticia/filigrana-momposina-cuando-el-oro-se-vuelve-encaje_20892"],
+  ["Artesanías de Colombia: memorias de oficio de la filigrana", "https://artesaniasdecolombia.com.co/Documentos/Contenido/40303_29844_filigrana,_mompox.pdf"]
+ ]
+};

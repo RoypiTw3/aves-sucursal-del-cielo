@@ -77,6 +77,8 @@ html.r-page #disc{display:none}
 .ring circle{fill:none;stroke:var(--ivory);stroke-width:2;stroke-linecap:round;stroke-dasharray:125.66;stroke-dashoffset:125.66}
 .isla-b .nm{display:block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:500;transition:max-width .55s var(--e1),opacity .3s,margin .55s var(--e1)}
 .isla-b .it.on .nm{max-width:120px;opacity:1;margin-left:9px}
+/* Con seis pasos, en celulares angostos la barra se compacta para no salirse de la pantalla */
+@media (max-width:390px){.isla-b{gap:0;padding:0 6px}.isla-b .it{padding:0 3px}.isla-b .ring{left:-1px}.isla-b .it.on{padding-right:11px}.isla-b .nm{font-size:13px}.isla-b .it.on .nm{margin-left:7px}}
 @media (max-width:350px){.isla-b .it.on .nm{max-width:0;opacity:0;margin-left:0}.isla-b .it.on{padding-right:4px}}
 html.r-home:not(.m) .isla-b{display:none}
 /* arriba */
@@ -160,6 +162,12 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .oc{position:relative;display:block;aspect-ratio:1/1.32;border-radius:22px;overflow:hidden;transition:transform .9s var(--e2)}
 .oc img{position:absolute;left:8%;top:7%;width:84%;height:58%;object-fit:contain;transition:transform 1.1s var(--e2)}
+.hl{position:relative;display:flex;align-items:center;gap:16px;margin-top:12px;padding:18px 56px 18px 18px;border-radius:22px;min-height:96px}
+.hl img{width:64px;height:64px;flex:none;object-fit:contain}
+.hl .ocn{position:static;display:flex;flex-direction:column;gap:2px}
+.hl .ocn b{font-size:20px;font-weight:500;letter-spacing:-.01em}
+.hl .ocn small{font-size:13px;opacity:.7}
+.hl .arr{right:18px;top:50%;bottom:auto;transform:translateY(-50%)}
 .ocn{position:absolute;left:14px;right:54px;bottom:14px}
 .ocn b{display:block;font-weight:500;font-size:16px;line-height:1.15}
 .ocn small{display:block;font-style:italic;font-size:12px;opacity:.65;margin-top:3px;line-height:1.3}
@@ -256,11 +264,15 @@ html:not(.m) .otras .wrap{max-width:1080px}
 <div id="live" class="sr" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="datos.js?v=2"></script>
+<script src="datos.js?v=3"></script>
 <script>
 (() => {
 'use strict';
-const A = window.AVES || [], P = window.PROYECTO || {}, N = A.length;
+// A: los pasos de la portada = las cinco aves y, al final, la historia de la tejeduría (si existe)
+const AV = window.AVES || [], P = window.PROYECTO || {}, HIST = window.HISTORIA || null;
+const A = HIST ? AV.concat([Object.assign({ tipo: 'historia', objs: [], fotos: [] }, HIST)]) : AV.slice();
+const N = A.length, NA = AV.length;
+const esHist = a => !!a && a.tipo === 'historia';
 if (!N) return;
 const doc = document, html = doc.documentElement;
 const $ = (s, r) => (r || doc).querySelector(s);
@@ -282,7 +294,7 @@ const ICON_PLAY = '<svg class="ico i-play" viewBox="0 0 18 18" aria-hidden="true
 const ICON_PIN = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1a4.2 4.2 0 0 0-4.2 4.2C2.8 8.4 7 13 7 13s4.2-4.6 4.2-7.8A4.2 4.2 0 0 0 7 1zm0 5.8a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z" fill="currentColor"/></svg>';
 const ARROW = '<svg viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h12M8.5 1 12.5 5l-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
 
-const stage = $('#stage'), bgEl = $('#bg'), cardEl = $('#card'), page = $('#page'), disc = $('#disc'), tabsEl = $('#tabs'),
+const stage = $('#stage'), bgEl = $('#bg'), cardEl = $('#card'), page = $('#page'), disc = $('#disc'), discTxt = disc.firstChild, tabsEl = $('#tabs'),
       isla = $('#isla'), live = $('#live'), probe = $('.probe'), meta = $('meta[name="theme-color"]'), scrim = $('#scrim');
 
 const S = { goto: 0, smooth: 0, int: 0, drag: false, trans: false, rc: 0, alpha: 0 };
@@ -342,7 +354,7 @@ function tabsSet(i, instant) {
 
 /* ---------- Isla ---------- */
 const avStyle = a => {
-  const m = USAR_ILUS ? (a.mini || {}) : { src: 'img/' + a.id + '-mini.webp?v=2', size: '92%', pos: '50% 55%' };
+  const m = esHist(a) ? { src: a.mini, size: '74%', pos: 'center' } : USAR_ILUS ? (a.mini || {}) : { src: 'img/' + a.id + '-mini.webp?v=2', size: '92%', pos: '50% 55%' };
   return 'background-color:' + a.tarjeta + ';background-image:url(\'' + (m.src || a.fotos[0].src) + '\');background-size:' + (m.size || 'cover') + ';background-position:' + (m.pos || 'center');
 };
 if (ISLA === 'abajo') {
@@ -573,6 +585,7 @@ function onChange() {
   islaSet(i); tabsSet(i);
   disc.href = '#/' + a.id;
   disc.setAttribute('aria-label', 'Conocer: ' + a.nombre);
+  discTxt.nodeValue = esHist(a) ? 'Conocer la historia ' : 'Conocer el ave ';
   t0 = performance.now();
   gsap.to(bgEl, { backgroundColor: a.fondo, duration: RM ? 0 : (S.trans ? DUR() : 0.6), ease: S.trans ? 'power2.inOut' : 'none', overwrite: true });
   meta.setAttribute('content', a.fondo);
@@ -809,7 +822,15 @@ function showPage(mode) {
 function renderPage(conIlus) {
   aud.pause();
   const r = route;
-  if (r.name === 'ave') {
+  if (r.name === 'ave' && esHist(A[r.i])) {
+    const a = A[r.i];
+    html.style.setProperty('--pbg', a.fondo); html.style.setProperty('--cbg', a.tarjeta);
+    meta.setAttribute('content', a.fondo);
+    doc.title = a.nombre + ' · Aves de la sucursal del cielo';
+    page.innerHTML = historiaHTML(a);
+    buildHero(r.i, false); placeHero();
+    live.textContent = a.nombre;
+  } else if (r.name === 'ave') {
     const a = A[r.i];
     html.style.setProperty('--pbg', a.fondo); html.style.setProperty('--cbg', a.tarjeta);
     meta.setAttribute('content', a.fondo);
@@ -837,7 +858,12 @@ const ICONOS = {
   cali: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a7 7 0 0 0-7 7c0 5.2 7 12 7 12s7-6.8 7-12a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="currentColor"/></svg>',
   nido: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9" cy="9.5" rx="2.6" ry="3.2" fill="currentColor"/><ellipse cx="15" cy="9.5" rx="2.6" ry="3.2" fill="currentColor"/><path d="M2.5 11.5h19c-.6 5.2-4.6 8.5-9.5 8.5s-8.9-3.3-9.5-8.5z" fill="currentColor"/></svg>',
   come: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.2" fill="currentColor"/><circle cx="16" cy="15.5" r="3.6" fill="currentColor"/><circle cx="12.5" cy="9" r="3.4" fill="currentColor"/><path d="M12.5 5.6c0-2 1.2-3 3-3.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
-  dato: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.6l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor"/></svg>'
+  dato: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.6l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor"/></svg>',
+  hilo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c5-3 11 3 16 0M4 12c5-3 11 3 16 0M4 18c5-3 11 3 16 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
+  telar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18M19 3v18M5 7h14M5 11h14M5 15h14M9 3v18M13 3v18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+  nudo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v5c0 2.2 1.8 4 4 4h2c2.2 0 4 1.8 4 4v5M17 3v5c0 2.2-1.8 4-4 4h-2c-2.2 0-4 1.8-4 4v5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
+  espiral: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.2c0-1 1.6-1 1.6.2 0 1.6-2.4 2-3.4.6-1.4-2 .4-4.6 2.8-4.6 3 0 4.6 3 3.6 5.6-1.2 3.4-5.6 4.4-8.4 2.2C5 14 5.4 8.8 9 6.6c4-2.4 9.6-.4 10.6 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  manos: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21v-5.5L4.5 11c-.7-.9.5-2.1 1.4-1.3L8 11.5V4.5c0-1.2 2-1.2 2 0V10m0-6.5c0-1.2 2-1.2 2 0V10m0-5c0-1.2 2-1.2 2 0V10m0-3.5c0-1.2 2-1.2 2 0V15c0 3-1.8 6-5 6h-1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 };
 const ICON_RELOJ = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
 const facts = arr => arr && arr.length ? '<dl class="facts">' + arr.map(f => '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('') + '</dl>' : '';
@@ -858,7 +884,7 @@ function birdHTML(a, i) {
   let n = 0;
   return ''
   + '<section class="hero"><div class="hcard" style="background:' + a.tarjeta + '"></div><div class="htext">'
-  +   '<p class="lbl ht">Ave ' + pad(i + 1) + ' de ' + pad(N) + '</p>'
+  +   '<p class="lbl ht">Ave ' + pad(i + 1) + ' de ' + pad(NA) + '</p>'
   +   '<h1 class="ht">' + esc(a.nombre) + '</h1>'
   +   '<p class="sci ht">' + esc(a.cientifico) + '</p>'
   +   (a.otros ? '<p class="otros ht">' + esc(a.otros) + '</p>' : '')
@@ -886,11 +912,34 @@ function birdHTML(a, i) {
   + '</details></div></section>'
   + otrasHTML(i) + footerHTML();
 }
+// Página de la historia de la tejeduría: mismo recorrido con línea central que las aves
+function historiaHTML(a) {
+  let n = 0;
+  return ''
+  + '<section class="hero"><div class="hcard" style="background:' + a.tarjeta + '"></div><div class="htext">'
+  +   '<p class="lbl ht">' + esc(a.etiqueta || '') + '</p>'
+  +   '<h1 class="ht">' + esc(a.nombre) + '</h1>'
+  +   '<p class="sci ht">' + esc(a.cientifico) + '</p>'
+  +   (a.intro ? '<p class="otros ht">' + esc(a.intro) + '</p>' : '')
+  + '</div></section>'
+  + '<section class="ruta"><div class="ruta-linea" aria-hidden="true"><i></i></div>'
+  + (a.capitulos || []).map(c => paso(++n, c.icono in ICONOS ? c.icono : 'hilo', esc(c.titulo), paras(c.texto), c.dato ? 'paso-dato' : '')).join('')
+  + '</section>'
+  + '<section class="sec fu"><div class="wrap"><details><summary>Fuentes</summary><ul>'
+  +   (a.fuentes || []).map(f => '<li>' + enlace(f[1], f[0]) + '</li>').join('')
+  + '</ul></details></div></section>'
+  + otrasHTML(null).replace(histLinkHTML(), '') + footerHTML();
+}
 const uniqFotos = a => a.fotos.filter((f, k, arr) => arr.findIndex(g => g.url === f.url) === k);
 function otrasHTML(skip) {
   return '<section class="otras"><div class="wrap"><h2 class="rv">' + (skip == null ? 'Las cinco aves' : 'Conoce las otras aves') + '</h2><div class="grid">'
-    + A.map((a, i) => i === skip ? '' : '<a class="oc rv" href="#/' + a.id + '" style="background:' + a.tarjeta + '"><img src="' + a.fotos[a.objs[1].f].src + '" alt="" loading="lazy"><span class="ocn"><b>' + esc(a.nombre) + '</b><small>' + esc(a.cientifico) + '</small></span><span class="arr">' + ARROW + '</span></a>').join('')
-    + '</div></div></section>';
+    + AV.map((a, i) => i === skip ? '' : '<a class="oc rv" href="#/' + a.id + '" style="background:' + a.tarjeta + '"><img src="' + a.fotos[a.objs[1].f].src + '" alt="" loading="lazy"><span class="ocn"><b>' + esc(a.nombre) + '</b><small>' + esc(a.cientifico) + '</small></span><span class="arr">' + ARROW + '</span></a>').join('')
+    + '</div>' + histLinkHTML() + '</div></section>';
+}
+// Tarjeta ancha que lleva a la historia de la tejeduría (en las páginas de las aves y en créditos)
+function histLinkHTML() {
+  if (!HIST) return '';
+  return '<a class="hl rv" href="#/' + HIST.id + '" style="background:' + HIST.tarjeta + '"><img src="' + HIST.mini + '" alt=""><span class="ocn"><small>' + esc(HIST.etiqueta || '') + '</small><b>' + esc(HIST.nombre) + '</b></span><span class="arr">' + ARROW + '</span></a>';
 }
 function footerHTML() {
   return '<footer class="pf"><div class="wrap"><p><b>' + esc(P.nombre || 'Aves de la sucursal del cielo') + '</b><br>' + esc(P.lugar || 'Cali, Colombia') + '</p><p><a href="#/creditos">Sobre esta página y créditos</a></p></div></footer>';
@@ -899,7 +948,7 @@ function creditosHTML() {
   return '<section class="hero hp"><div class="htext"><p class="lbl ht">Sobre esta página</p><h1 class="ht">' + esc(P.nombre) + '</h1>' + (P.intro || []).map(p => '<p class="lead ht">' + esc(p) + '</p>').join('') + '</div></section>'
     + otrasHTML(null)
     + '<section class="sec cr"><div class="wrap"><h2>Créditos</h2>' + (P.creditos ? '<p>' + esc(P.creditos) + '</p>' : '')
-    + A.map(a => '<h3>' + esc(a.nombre) + '</h3><ul>'
+    + AV.map(a => '<h3>' + esc(a.nombre) + '</h3><ul>'
         + uniqFotos(a).map(f => '<li><b>Foto:</b> ' + esc(f.autor) + (f.lugar ? ', ' + esc(f.lugar) : '') + ', ' + esc(f.licencia) + ', <a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.fuente || 'Wikimedia Commons') + '</a></li>').join('')
         + ((a.nido && a.nido.fotos) || []).map(f => '<li><b>Nido:</b> ' + esc(f.autor) + (f.lugar ? ', ' + esc(f.lugar) : '') + ', ' + esc(f.licencia) + ', <a href="' + esc(f.url) + '" target="_blank" rel="noopener">iNaturalist</a></li>').join('')
         + (a.canto && a.canto.src ? '<li><b>Canto:</b> ' + esc(a.canto.autor) + ', ' + esc(a.canto.licencia) + ', <a href="' + esc(a.canto.url) + '" target="_blank" rel="noopener">' + esc(a.canto.xc) + '</a></li>' : '')
