@@ -30,6 +30,7 @@ from scipy import ndimage
 
 # linea: centro de la rama de (x0, y0) a (x1, y1). T: grosor en px. patas: x de cada pata
 # (ahí la rama pasa por delante de los dedos). ramita: 1 arriba al final, -1 arriba al inicio, 0 sin ramita.
+# frontal: ave de frente; la rama pasa por delante de la cola y solo en esas zonas (x0, x1) deja ver los dedos.
 # encima: la rama tapa un poco la barriga (aves sentadas sin patas a la vista).
 def subir(T):  # los dedos quedan sobre la mitad de arriba de la rama
     return 6 - 0.42 * T
@@ -42,11 +43,11 @@ def L(x0, y0, x1, y1, T):
 
 RAMAS = {
     'tangara-rastrojera-1': dict(linea=L(150, 487, 760, 371, 44), T=44, patas=[328, 558], ramita=1),
-    'tangara-rastrojera-2': dict(linea=L(40, 708, 660, 688, 50), T=50, patas=[240, 350], ramita=1),
+    'tangara-rastrojera-2': dict(linea=(250, 930, 1240, 629), T=70, patas=[], ramita=1),
     'tangara-rastrojera-3': dict(linea=L(40, 558, 660, 544, 44), T=44, patas=[245], ramita=1),
-    'pechirrojo-1': dict(linea=(-150, 756, 610, 748), T=56, patas=[195, 318], ramita=-1),
+    'pechirrojo-1': dict(linea=(-150, 756, 610, 748), T=56, patas=[], ramita=-1, frontal=[(160, 228), (290, 348)]),
     'pechirrojo-2': dict(linea=L(70, 451, 600, 562, 40), T=40, patas=[255, 345], ramita=-1),
-    'pechirrojo-3': dict(linea=L(-20, 578, 470, 568, 50), T=50, patas=[220, 285], ramita=1),
+    'pechirrojo-3': dict(linea=(120, 492, 690, 290), T=42, patas=[], ramita=1),
     'bichofue-1': dict(linea=L(30, 819, 700, 819, 50), T=50, patas=[335], ramita=1),
     'bichofue-2': dict(linea=L(90, 657, 640, 822, 46), T=46, patas=[312, 408], ramita=-1),
     'bichofue-3': dict(linea=L(0, 687, 650, 730, 46), T=46, patas=[160, 330], ramita=1),
@@ -60,8 +61,6 @@ RAMAS = {
 
 # Zonas a borrar (restos de la rama original), como polígonos.
 BORRAR = {
-    'pechirrojo-3': [[(186, 556), (330, 556), (330, 820), (186, 820)]],
-    'pechirrojo-1': [[(176, 786), (210, 786), (210, 800), (176, 800)]],
 }
 
 TONO = np.array([0.74, 0.66, 0.56], np.float32)
@@ -207,6 +206,11 @@ def procesar(nombre, src_dir, out_dir, corteza):
     if p.get('encima'):
         e = p['encima']
         frente = np.maximum(frente, np.clip(ndimage.shift(r_a, (e, 0), order=1), 0, 1))
+    if p.get('frontal'):
+        dedos = np.zeros((H, W), np.float32)
+        for fa, fb in p['frontal']:
+            dedos = np.maximum(dedos, np.clip(np.minimum(xx - (fa + ox), (fb + ox) - xx) / 5 + 1, 0, 1))
+        frente = np.maximum(frente, 1 - dedos * (1 - np.clip((vv - 0.42) / 0.10, 0, 1)))
     frente = frente * al
     out_rgb = out_rgb * (1 - frente[..., None]) + r_rgb * frente[..., None]
     out_a = np.maximum(out_a, frente)

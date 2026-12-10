@@ -131,11 +131,11 @@ window.AVES = [
     "alt": "Tangara rastrojera"
    },
    {
-    "src": "img/tangara-rastrojera-2.webp?v=2",
-    "ar": 1.2552,
-    "autor": "Don Marsille",
+    "src": "img/tangara-rastrojera-2.webp?v=3",
+    "ar": 1.31,
+    "autor": "cmmteixeira",
     "licencia": "CC BY-NC 4.0",
-    "url": "https://www.inaturalist.org/observations/203880787",
+    "url": "https://www.inaturalist.org/observations/257898740",
     "fuente": "iNaturalist",
     "lugar": "Cali",
     "alt": "Tangara rastrojera"
@@ -209,16 +209,16 @@ window.AVES = [
    {
     "f": 2,
     "sp": 1.25,
-    "c": [72, 75, 54],
+    "c": [72, 75, 48],
     "m": {
      "cx": 0.74,
-     "w": 0.54,
+     "w": 0.5,
      "vy": 0.9
     },
     "d": {
      "x": 80,
      "y": 67,
-     "w": 17.6
+     "w": 15
     }
    }
   ],
@@ -301,7 +301,7 @@ window.AVES = [
   ],
   "fotos": [
    {
-    "src": "img/pechirrojo-1.webp?v=2",
+    "src": "img/pechirrojo-1.webp?v=3",
     "ar": 0.76,
     "autor": "beto_ortiz_m",
     "licencia": "CC BY-NC 4.0",
@@ -321,11 +321,11 @@ window.AVES = [
     "alt": "Pechirrojo"
    },
    {
-    "src": "img/pechirrojo-3.webp?v=2",
-    "ar": 0.6015,
-    "autor": "Juan Daniel Salazar T",
+    "src": "img/pechirrojo-3.webp?v=3",
+    "ar": 1.3735,
+    "autor": "Aymer Andrés Vásquez-Ordóñez",
     "licencia": "CC BY-NC 4.0",
-    "url": "https://www.inaturalist.org/observations/84107401",
+    "url": "https://www.inaturalist.org/observations/120555981",
     "fuente": "iNaturalist",
     "lugar": "Cali",
     "alt": "Pechirrojo"
@@ -886,7 +886,7 @@ window.PROYECTO = {
  "nombre": "Aves de la sucursal del cielo",
  "lugar": "Cali, Colombia",
  "intro": ["Cali es una ciudad de aves: en su zona urbana y sus alrededores se han reportado más de 300 especies, según la Guía ilustrada de las aves de Santiago de Cali (2025).", "Esta página presenta cinco aves que viven en Cali todo el año: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas."],
- "creditos": "Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. Todo se usa según sus licencias Creative Commons y sin fines comerciales. A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. Las ramas donde se paran las aves se armaron con la corteza de la rama de la foto del bichofué de Oleg Rouvinski Vasilieva (iNaturalist, CC BY-NC 4.0)."
+ "creditos": "Las fotos de las aves fueron tomadas en Cali por observadores de iNaturalist. Las de los nidos también vienen de iNaturalist y los cantos, de xeno-canto. Las esculturas en filigrana de plata son de Néstor Miller Lemos González (@joyasillero). Todo se usa según sus licencias Creative Commons y sin fines comerciales. A las fotos de las aves se les quitó el fondo y se les ajustó el brillo, y algunos cantos se recortaron; esas versiones se comparten con la misma licencia de la original. Las ramas donde se paran las aves se armaron con la corteza de la rama de la foto del bichofué de Oleg Rouvinski Vasilieva (iNaturalist, CC BY-NC 4.0)."
 };
 window.HISTORIA = {
  "id": "tejeduria",

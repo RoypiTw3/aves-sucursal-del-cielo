@@ -4,14 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Aves de la sucursal del cielo</title>
-<meta name="description" content="Cinco aves comunes de Cali: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas en la ciudad.">
+<meta name="description" content="Cinco aves de Cali: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas. Y la historia de la tejeduría, del hilo a la filigrana.">
+<link rel="canonical" href="https://avesdelasucursaldelcielo.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aves de la sucursal del cielo">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://avesdelasucursaldelcielo.com/">
+<meta property="og:title" content="Aves de la sucursal del cielo">
+<meta property="og:description" content="Cinco aves de Cali: cómo reconocerlas, cómo suena su canto, cómo hacen su nido y dónde verlas. Y la historia de la tejeduría, del hilo a la filigrana.">
+<meta property="og:image" content="https://avesdelasucursaldelcielo.com/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Las cinco aves de Cali sobre sus ramas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="img/icono-180.png">
 <meta name="theme-color" content="#BEE5D3">
 <!-- La página usa siempre sus colores claros: el navegador no la oscurece aunque el sistema esté en modo oscuro -->
 <meta name="color-scheme" content="only light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M2 21 15 5l2 16z' fill='%231D1B2E'/%3E%3Cpath d='m11 21 15-10-4 12z' fill='%231D1B2E' opacity='.45'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..500&display=swap"><style>
+<link rel="preload" href="lib/figtree-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Letra y programa de movimiento van dentro del sitio (lib/) para no depender de otros servidores */
+@font-face{font-family:Figtree;font-style:normal;font-weight:400 700;font-display:swap;src:url(lib/figtree-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-style:italic;font-weight:400 500;font-display:swap;src:url(lib/figtree-italic.woff2) format('woff2')}
 :root{color-scheme:only light;--ink:#1D1B2E;--ivory:#FAF6F0;--grey:#55535f;--grey2:#77757f;--paper:#FBFAF8;--pbg:#BEE5D3;--cbg:#D7F0E4;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--u:calc(100vw/1440);--e1:cubic-bezier(.77,0,.18,1);--e2:cubic-bezier(.16,1,.3,1)}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}
@@ -110,7 +125,7 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .hcard{position:absolute;border-radius:26px}
 .hcard .obj,.hcard .sh{visibility:visible;will-change:auto}
 .htext{position:relative;padding:0 24px;text-align:center}
-.lbl{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;opacity:.6}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;opacity:.76}
 .hero h1{font-size:clamp(34px,10vw,46px);font-weight:500;letter-spacing:-.025em;line-height:1.02;margin:12px 0 8px}
 .hero .sci{font-style:italic;font-size:18px;opacity:.72}
 .hero .otros{font-size:14px;line-height:1.5;opacity:.75;margin:12px auto 0;max-width:30em}
@@ -128,7 +143,7 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
 .facts>div{background:var(--cbg);border-radius:18px;padding:14px 16px}
 .facts .wide{grid-column:1/-1}
-.facts dt{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.55}
+.facts dt{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.74}
 .facts dd{font-size:16px;font-weight:500;line-height:1.35;margin-top:5px}
 .sec.canto{background:var(--cbg)}
 .ono{font-size:clamp(30px,9vw,40px);font-weight:500;letter-spacing:-.02em;line-height:1.05;color:var(--ink)!important;margin:0 0 20px}
@@ -155,7 +170,7 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .fu summary::-webkit-details-marker{display:none}
 .fu summary::after{content:'+';font-size:22px;font-weight:400}
 .fu details[open] summary::after{content:'–'}
-.fu h3{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.55;margin:18px 0 6px}
+.fu h3{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.74;margin:18px 0 6px}
 .fu li{font-size:14px;line-height:1.5;color:var(--grey);padding:5px 0;overflow-wrap:anywhere}
 .otras{background:var(--pbg);padding:60px 16px 64px}
 .otras h2{font-size:28px;font-weight:500;letter-spacing:-.02em;margin:0 8px 20px}
@@ -172,6 +187,7 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .ocn b{display:block;font-weight:500;font-size:16px;line-height:1.15}
 .ocn small{display:block;font-style:italic;font-size:12px;opacity:.65;margin-top:3px;line-height:1.3}
 .arr{position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--ivory);display:grid;place-items:center}
+@media (max-width:345px){.oc img{top:5%;height:50%}.ocn{right:48px;left:11px}.ocn b{font-size:14px}.ocn small{font-size:11px}.oc .arr{width:30px;height:30px;right:10px}}
 .arr svg{width:14px;height:10px}
 @media (hover:hover){.oc:hover{transform:translateY(-8px)}.oc:hover img{transform:scale(1.05)}}
 .pf{background:var(--ink);color:var(--ivory);padding:36px 24px calc(var(--sab) + 110px)}
@@ -193,7 +209,7 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .nodo svg{width:22px;height:22px}
 .paso.on .nodo{background:var(--ink);color:var(--ivory)}
 .tarj{background:#fff;border-radius:26px;padding:40px 18px 22px;box-shadow:0 12px 34px rgba(29,27,46,.07)}
-.paso-n{font-size:11.5px;font-weight:600;letter-spacing:.1em;opacity:.45;text-align:center;font-variant-numeric:tabular-nums}
+.paso-n{font-size:11.5px;font-weight:600;letter-spacing:.1em;opacity:.8;text-align:center;font-variant-numeric:tabular-nums}
 .tarj h2{font-size:25px;font-weight:500;letter-spacing:-.02em;line-height:1.1;text-align:center;margin:4px 0 14px}
 .tarj p{font-size:16px;line-height:1.58;color:var(--grey)}
 .tarj p+p{margin-top:8px}
@@ -227,7 +243,7 @@ html:not(.m) .gal.altas figure{flex-basis:46%}
 .chips span{background:var(--pbg);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500}
 .paso-dato .tarj{background:var(--ink);color:var(--ivory)}
 .paso-dato .tarj p{color:var(--ivory);font-size:18.5px;line-height:1.5;text-align:center}
-.paso-dato .paso-n{opacity:.6}
+.paso-dato .paso-n{opacity:.75}
 .paso-dato.on .nodo{background:var(--pbg);color:var(--ink)}
 .hcard .ilu{z-index:2}
 .hcard .obj img{transform-origin:50% 60%}
@@ -267,8 +283,9 @@ html:not(.m) .otras .wrap{max-width:1080px}
 <main id="page" tabindex="-1"></main>
 <div id="live" class="sr" aria-live="polite"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="datos.js?v=4"></script>
+<noscript><p style="position:fixed;inset:0;z-index:99;display:grid;place-items:center;margin:0;padding:24px;text-align:center;background:#BEE5D3;color:#1D1B2E">Para ver las aves y escuchar sus cantos, activa JavaScript en tu navegador.</p></noscript>
+<script src="lib/gsap-3.12.5.min.js"></script>
+<script src="datos.js?v=6"></script>
 <script>
 (() => {
 'use strict';
@@ -358,7 +375,7 @@ function tabsSet(i, instant) {
 
 /* ---------- Isla ---------- */
 const avStyle = a => {
-  const m = esHist(a) ? { src: a.mini, size: '74%', pos: 'center' } : USAR_ILUS ? (a.mini || {}) : { src: 'img/' + a.id + '-mini.webp?v=2', size: '92%', pos: '50% 55%' };
+  const m = esHist(a) ? { src: a.mini, size: '74%', pos: 'center' } : USAR_ILUS ? (a.mini || {}) : { src: 'img/' + a.id + '-mini.webp?v=3', size: '92%', pos: '50% 55%' };
   return 'background-color:' + a.tarjeta + ';background-image:url(\'' + (m.src || a.fotos[0].src) + '\');background-size:' + (m.size || 'cover') + ';background-position:' + (m.pos || 'center');
 };
 if (ISLA === 'abajo') {
