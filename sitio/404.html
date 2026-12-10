@@ -3,7 +3,8 @@
 <meta name="color-scheme" content="only light"><meta name="robots" content="noindex"><title>Esta página no existe · Aves de la sucursal del cielo</title>
 <script>
 // Si alguien escribe /pechirrojo en vez de /#/pechirrojo, lo lleva al ave
-var r = location.pathname.replace(/^\/|\/$/g, '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+var r = location.pathname; try { r = decodeURIComponent(r); } catch (e) {}
+r = r.replace(/^\/|\/$/g, '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 var rutas = { 'tangara-rastrojera': 1, 'pechirrojo': 1, 'bichofue': 1, 'azulejo': 1, 'espatulilla': 1, 'tejeduria': 1, 'creditos': 1 };
 var alias = { 'tangara': 'tangara-rastrojera', 'azulejo-comun': 'azulejo', 'filigrana': 'tejeduria' };
 r = alias[r] || r;
