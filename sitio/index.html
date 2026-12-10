@@ -218,6 +218,10 @@ html.isla-open #scrim{opacity:1;visibility:visible}
 .gal.varias figure{flex-basis:86%}
 .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:var(--cbg)}
 .gal .ilu img{object-fit:contain;padding:12%}
+.gal.altas figure{flex-basis:74%}
+.paso-dato .gal figcaption{color:rgba(250,246,240,.82);font-size:14px;text-align:center;margin-top:9px}
+.gal.altas img{aspect-ratio:4/5}
+html:not(.m) .gal.altas figure{flex-basis:46%}
 .gal figcaption{font-size:12px;color:var(--grey2);margin-top:6px;line-height:1.4}
 .tarj p.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chips span{background:var(--pbg);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500}
@@ -264,7 +268,7 @@ html:not(.m) .otras .wrap{max-width:1080px}
 <div id="live" class="sr" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="datos.js?v=3"></script>
+<script src="datos.js?v=4"></script>
 <script>
 (() => {
 'use strict';
@@ -912,6 +916,8 @@ function birdHTML(a, i) {
   + '</details></div></section>'
   + otrasHTML(i) + footerHTML();
 }
+// Fotos de un capítulo de la historia (verticales, se deslizan de lado)
+const galHist = fs => !fs || !fs.length ? '' : '<div class="gal altas' + (fs.length > 1 ? ' varias' : '') + '">' + fs.map(f => '<figure><img src="' + f.src + '" alt="' + esc(f.alt || 'Escultura en filigrana de plata. ' + f.pie) + '" loading="lazy"><figcaption>' + esc(f.pie) + '</figcaption></figure>').join('') + '</div>';
 // Página de la historia de la tejeduría: mismo recorrido con línea central que las aves
 function historiaHTML(a) {
   let n = 0;
@@ -923,9 +929,10 @@ function historiaHTML(a) {
   +   (a.intro ? '<p class="otros ht">' + esc(a.intro) + '</p>' : '')
   + '</div></section>'
   + '<section class="ruta"><div class="ruta-linea" aria-hidden="true"><i></i></div>'
-  + (a.capitulos || []).map(c => paso(++n, c.icono in ICONOS ? c.icono : 'hilo', esc(c.titulo), paras(c.texto), c.dato ? 'paso-dato' : '')).join('')
+  + (a.capitulos || []).map(c => paso(++n, c.icono in ICONOS ? c.icono : 'hilo', esc(c.titulo), galHist(c.fotos) + paras(c.texto), c.dato ? 'paso-dato' : '')).join('')
   + '</section>'
-  + '<section class="sec fu"><div class="wrap"><details><summary>Fuentes</summary><ul>'
+  + '<section class="sec fu"><div class="wrap"><details><summary>Fuentes y créditos</summary>'
+  +   (a.creditoFotos ? '<h3>Fotos</h3><ul><li>' + esc(a.creditoFotos) + '</li></ul>' : '') + '<h3>Información</h3><ul>'
   +   (a.fuentes || []).map(f => '<li>' + enlace(f[1], f[0]) + '</li>').join('')
   + '</ul></details></div></section>'
   + otrasHTML(null).replace(histLinkHTML(), '') + footerHTML();

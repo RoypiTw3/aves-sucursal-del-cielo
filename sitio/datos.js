@@ -903,63 +903,63 @@ window.HISTORIA = {
   {
    "f": 0,
    "sp": 0.9,
-   "c": [52, 30, 30],
+   "c": [52, 27, 46],
    "m": {
     "cx": 0.5,
-    "w": 0.26
+    "w": 0.42
    },
    "d": {
     "x": 30,
-    "y": 22,
-    "w": 8
+    "y": 20,
+    "w": 12
    }
   },
   {
    "f": 1,
    "sp": 1.1,
-   "c": [30, 70, 48],
+   "c": [29, 73, 46],
    "m": {
-    "cx": 0.3,
+    "cx": 0.28,
     "w": 0.46,
-    "vy": 0.25
+    "vy": 0.2
    },
    "d": {
     "x": 9,
-    "y": 68,
-    "w": 15
+    "y": 66,
+    "w": 17
    }
   },
   {
    "f": 2,
    "sp": 1.25,
-   "c": [74, 70, 34],
+   "c": [75, 73, 38],
    "m": {
     "cx": 0.75,
-    "w": 0.32,
+    "w": 0.36,
     "vy": 0.8
    },
    "d": {
     "x": 80,
     "y": 66,
-    "w": 10
+    "w": 13
    }
   }
  ],
  "fotos": [
   {
-   "src": "img/filigrana-1.svg",
-   "ar": 0.4839,
-   "alt": "Adorno de filigrana en forma de pluma"
+   "src": "img/escultura-portada-1.webp",
+   "ar": 0.5913,
+   "alt": "Escultura de la tangara rastrojera en filigrana de plata"
   },
   {
-   "src": "img/filigrana-2.svg",
-   "ar": 1.4,
-   "alt": "Adorno de filigrana en espiral"
+   "src": "img/escultura-portada-2.webp",
+   "ar": 0.7149,
+   "alt": "Escultura del bichofué en filigrana de plata"
   },
   {
-   "src": "img/filigrana-3.svg",
-   "ar": 0.7895,
-   "alt": "Adorno de filigrana en forma de gota"
+   "src": "img/escultura-portada-3.webp",
+   "ar": 0.5341,
+   "alt": "Escultura del pechirrojo en filigrana de plata"
   }
  ],
  "capitulos": [
@@ -986,13 +986,49 @@ window.HISTORIA = {
   {
    "icono": "espiral",
    "titulo": "Tejer con plata: la filigrana",
-   "texto": ["La palabra filigrana viene del latín filum, hilo, y granum, grano. Son hilos de metal torcidos y bolitas diminutas, soldados entre sí.", "Las piezas más antiguas que se conocen tienen unos 4.500 años: entre ellas, la vaina de oro de una daga hallada en las tumbas reales de Mesopotamia, en el actual Irak. En la Edad Media la trabajaban los moros en España, y de ahí llegó con los españoles a América, donde se juntó con el saber de los orfebres indígenas.", "Cerca de Cali, en la región Calima, entre el año 500 antes de Cristo y el 1000 después de Cristo, los orfebres ya fundían el metal para hacer alambres, bolitas y espirales que luego soldaban, con una técnica parecida a la filigrana. Muchas de esas piezas se pueden ver hoy en Cali, en el Museo del Oro Calima del Banco de la República.", "Para hacer filigrana, el metal se funde y se estira por la hilera hasta sacar hilos de menos de un milímetro. Dos hilos se tuercen juntos, se arma un marco con la forma de la pieza y se rellena con figuras que los filigranistas llaman caracoles, culebrilla o trenza. Todo se suelda al final."]
+   "texto": ["La palabra filigrana viene del latín filum, hilo, y granum, grano. Son hilos de metal torcidos y bolitas diminutas, soldados entre sí.", "Las piezas más antiguas que se conocen tienen unos 4.500 años: entre ellas, la vaina de oro de una daga hallada en las tumbas reales de Mesopotamia, en el actual Irak. En la Edad Media la trabajaban los moros en España, y de ahí llegó con los españoles a América, donde se juntó con el saber de los orfebres indígenas.", "Cerca de Cali, en la región Calima, entre el año 500 antes de Cristo y el 1000 después de Cristo, los orfebres ya fundían el metal para hacer alambres, bolitas y espirales que luego soldaban, con una técnica parecida a la filigrana. Muchas de esas piezas se pueden ver hoy en Cali, en el Museo del Oro Calima del Banco de la República.", "Para hacer filigrana, el metal se funde y se estira por la hilera hasta sacar hilos de menos de un milímetro. Dos hilos se tuercen juntos, se arma un marco con la forma de la pieza y se rellena con figuras que los filigranistas llaman caracoles, culebrilla o trenza. Todo se suelda al final."],
+   "fotos": [
+    {
+     "src": "img/escultura-detalle-pechirrojo.webp",
+     "pie": "Espalda del pechirrojo: cada pluma es un marco de plata relleno de hilo."
+    },
+    {
+     "src": "img/escultura-detalle-espatulilla.webp",
+     "pie": "La cola de la espatulilla lleva una hilera de espirales a cada lado."
+    },
+    {
+     "src": "img/escultura-detalle-bichofue.webp",
+     "pie": "Espalda del bichofué, con espirales en la cola."
+    }
+   ]
   },
   {
    "icono": "dato",
    "dato": true,
    "titulo": "Del hilo al ave",
-   "texto": ["Por eso a la filigrana le dicen encaje de metal o tejido de oro y plata. Las esculturas de esta muestra siguen ese camino: hilos de plata muy delgados, enrollados en espirales y soldados uno a uno hasta tomar la forma de las aves de Cali."]
+   "texto": ["Por eso a la filigrana le dicen encaje de metal o tejido de oro y plata. Las esculturas de esta muestra, hechas por el joyero Néstor Miller Lemos González, siguen ese camino: hilos de plata muy delgados, enrollados en espirales y soldados uno a uno hasta tomar la forma de las aves de Cali."],
+   "fotos": [
+    {
+     "src": "img/escultura-tangara-rastrojera.webp",
+     "pie": "Tangara rastrojera"
+    },
+    {
+     "src": "img/escultura-pechirrojo.webp",
+     "pie": "Pechirrojo"
+    },
+    {
+     "src": "img/escultura-bichofue.webp",
+     "pie": "Bichofué"
+    },
+    {
+     "src": "img/escultura-azulejo.webp",
+     "pie": "Azulejo común"
+    },
+    {
+     "src": "img/escultura-espatulilla.webp",
+     "pie": "Espatulilla"
+    }
+   ]
   }
  ],
  "fuentes": [
@@ -1013,5 +1049,6 @@ window.HISTORIA = {
   ["Wikipedia: Museo del Oro Calima", "https://en.wikipedia.org/wiki/Calima_Gold_Museum"],
   ["Artesanías de Colombia (2026): cuando el oro se vuelve encaje", "https://artesaniasdecolombia.com.co/PortalAC/Noticia/filigrana-momposina-cuando-el-oro-se-vuelve-encaje_20892"],
   ["Artesanías de Colombia: memorias de oficio de la filigrana", "https://artesaniasdecolombia.com.co/Documentos/Contenido/40303_29844_filigrana,_mompox.pdf"]
- ]
+ ],
+ "creditoFotos": "Esculturas en filigrana de plata de Néstor Miller Lemos González (@joyasillero)."
 };
